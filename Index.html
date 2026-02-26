@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EAN Kickoff 2026 - BP Agenda</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Chakra+Petch:ital,wght@0,400;0,600;0,700;1,700&family=Inter:wght@400;500;600;700&display=swap');
+
+        html, body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f1f5f9;
+            -webkit-print-color-adjust: exact;
+            print-color-adjust: exact;
+        }
+
+        .font-sports { font-family: 'Chakra Petch', sans-serif; }
+
+        .bg-theme-gradient {
+            background: linear-gradient(135deg, #001f3f 0%, #003087 50%, #005eb8 100%);
+        }
+
+        /* Abstract card background to replace images */
+        .card-graphic {
+            background: radial-gradient(circle at top right, rgba(34, 211, 238, 0.1), transparent 70%);
+        }
+
+        @media print {
+            body { background-color: #ffffff; margin: 0; padding: 0; }
+            .no-print { display: none !important; }
+            .avoid-break { page-break-inside: avoid; break-inside: avoid; }
+            .page-break { page-break-before: always; }
+            .container { box-shadow: none !important; max-width: 100% !important; width: 100% !important; }
+        }
+    </style>
+</head>
+<body class="text-slate-800 py-8">
+
+    <!-- Print Control Bar (Hidden on actual PDF) -->
+    <div class="no-print max-w-3xl mx-auto mb-6 flex justify-between items-center bg-white p-4 rounded-xl shadow-md border border-slate-200">
+        <div>
+            <h2 class="font-bold text-slate-800">Business Partner PDF Generator</h2>
+            <p class="text-xs text-slate-500">Ensure "Background Graphics" is checked in your print settings.</p>
+        </div>
+        <button onclick="window.print()" class="bg-[#003087] hover:bg-[#001f3f] text-white font-bold py-2 px-6 rounded-lg shadow-md transition flex items-center gap-2">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg>
+            SAVE AS PDF
+        </button>
+    </div>
+
+    <!-- Main PDF Document Container -->
+    <div class="container max-w-3xl mx-auto bg-slate-50 min-h-screen shadow-2xl relative flex flex-col">
+        
+        <!-- App-Style Header -->
+        <header class="bg-theme-gradient text-white px-8 py-6 shrink-0 z-20 shadow-md flex justify-between items-end avoid-break">
+            <div>
+                <div class="flex items-center gap-3 mb-1">
+                    <!-- EAN Shield SVG -->
+                    <div class="w-12 h-12 relative">
+                        <svg viewBox="0 0 100 100" class="drop-shadow-md">
+                            <path d="M50 95 C20 80 5 60 5 30 L5 10 L50 0 L95 10 L95 30 C95 60 80 80 50 95 Z" fill="none" stroke="white" stroke-width="8"/>
+                            <text x="50" y="45" font-family="Arial" font-weight="900" font-size="28" text-anchor="middle" fill="white">EAN</text>
+                            <text x="50" y="75" font-family="Arial" font-weight="900" font-size="24" text-anchor="middle" fill="#22d3ee">26</text>
+                        </svg>
+                    </div>
+                    <div>
+                        <h1 class="text-3xl font-sports italic font-bold tracking-wider text-white leading-none">KickOff</h1>
+                        <p class="text-cyan-300 text-[10px] uppercase tracking-[0.2em] font-bold mt-1">One Team One Goal</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-right">
+                <!-- Roche Logo -->
+                <svg height="34" viewBox="0 0 120 68" xmlns="http://www.w3.org/2000/svg" class="ml-auto mb-2 opacity-90">
+                    <path d="M30 2 L90 2 L118 34 L90 66 L30 66 L2 34 Z" fill="none" stroke="white" stroke-width="3"/>
+                    <text x="60" y="46" font-family="Arial, sans-serif" font-weight="bold" font-size="28" text-anchor="middle" fill="white" letter-spacing="1">Roche</text>
+                </svg>
+                <div class="bg-[#001f3f] px-3 py-1 rounded text-[10px] font-bold text-slate-300 border border-white/10 uppercase tracking-widest inline-block">
+                    The 12th Player
+                </div>
+            </div>
+        </header>
+
+        <!-- DAY 1: WEDNESDAY -->
+        <div class="px-8 py-6 pb-2 avoid-break">
+            <h2 class="text-2xl font-sports italic font-bold text-[#003087] border-b-2 border-cyan-400 pb-2 mb-4">DAY 1: 25TH FEB (EVENING)</h2>
+        </div>
+        <div class="px-8 space-y-4">
+            <!-- Event Card -->
+            <div class="bg-white rounded-xl p-0 shadow-sm border border-slate-200 relative overflow-hidden flex avoid-break card-graphic">
+                <div class="absolute left-0 top-0 bottom-0 w-1.5 bg-[#003087] z-10"></div>
+                <div class="p-5 pl-8 flex-1 relative z-10">
+                    <div class="flex items-center gap-2 mb-1">
+                        <span class="font-sports italic font-bold text-slate-900 text-xl">19:00</span>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-800 leading-tight mb-2 uppercase tracking-tight">Gala Dinner</h3>
+                    <div class="flex flex-wrap items-center gap-2 mt-2">
+                        <div class="flex items-center text-slate-500 text-xs font-bold bg-slate-100 px-2 py-1 rounded border border-slate-200">👥 Roche Team + BPs</div>
+                        <div class="flex items-center text-slate-500 text-xs font-medium bg-slate-50 px-2 py-1 rounded shadow-sm border border-slate-100"><span class="mr-1">🤵🏿‍♂️</span> Cocktail / Gala</div>
+                    </div>
+                    <div class="mt-4 pt-3 border-t border-dashed border-slate-200 flex justify-between items-center">
+                        <div class="text-[10px] font-bold text-slate-400 uppercase tracking-wider">ALL ALLIANCE MEMBERS</div>
+                        <div class="bg-[#005eb8] text-white px-4 py-1.5 rounded-full text-[10px] font-bold uppercase tracking-wide">MANDATORY</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- DAY 2: THURSDAY -->
+        <div class="px-8 py-6 pb-2 mt-4 avoid-break">
+            <h2 class="text-2xl font-sports italic font-bold text-[#003087] border-b-2 border-cyan-400 pb-2 mb-4">DAY 2: 26TH FEB</h2>
+        </div>
+        <div class="px-8 space-y-4">
+            
+            <!-- Event -->
+            <div class="bg-white rounded-xl p-0 shadow-sm border border-slate-200 relative overflow-hidden flex avoid-break card-graphic">
+                <div class="absolute left-0 top-0 bottom-0 w-1.5 bg-[#0f172a] z-10"></div>
+                <div class="p-5 pl-8 flex-1 relative z-10">
+                    <div class="flex items-center gap-2 mb-1">
+                        <span class="font-sports italic font-bold text-slate-900 text-xl">09:00</span>
+                        <span class="text-[10px] font-bold text-cyan-600 bg-cyan-50 px-2 py-0.5 rounded">15m</span>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-800 leading-tight mb-1 uppercase tracking-tight">The Kick-off</h3>
+                    <p class="text-sm text-slate-600 font-medium mb-3">Welcome & Introductions: Setting the 2026 Alliance stage.</p>
+                    <div class="flex flex-wrap items-center gap-2 mt-2">
+                        <div class="flex items-center text-slate-500 text-xs font-bold bg-slate-100 px-2 py-1 rounded border border-slate-200">🎤 Lilly Kamande</div>
+                    </div>
+                    <div class="mt-4 pt-3 border-t border-dashed border-slate-200 flex justify-between items-center">
+                        <div class="text-[10px] font-bold text-slate-400 uppercase tracking-wider">BUSINESS PARTNERS</div>
+                        <div class="bg-slate-200 text-slate-700 px-4 py-1.5 rounded-full text-[10px] font-bold uppercase tracking-wide">SESSION</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Event -->
+            <div class="bg-white rounded-xl p-0 shadow-sm border border-slate-200 relative overflow-hidden flex avoid-break card-graphic">
+                <div class="absolute left-0 top-0 bottom-0 w-1.5 bg-[#0f172a] z-10"></div>
+                <div class="p-5 pl-8 flex-1 relative z-10">
+                    <div class="flex items-center gap-2 mb-1">
+                        <span class="font-sports italic font-bold text-slate-900 text-xl">09:15</span>
+                        <span class="text-[10px] font-bold text-cyan-600 bg-cyan-50 px-2 py-0.5 rounded">20m</span>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-800 leading-tight mb-1 uppercase tracking-tight">The 2026 Playbook</h3>
+                    <p class="text-sm text-slate-600 font-medium mb-3">Opening: EAN Strategic Priorities & the "One Goal" Vision.</p>
+                    <div class="flex flex-wrap items-center gap-2 mt-2">
+                        <div class="flex items-center text-slate-500 text-xs font-bold bg-slate-100 px-2 py-1 rounded border border-slate-200">🎤 Taofik Oloruko Oba</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Event -->
+            <div class="bg-white rounded-xl p-0 shadow-sm border border-slate-200 relative overflow-hidden flex avoid-break card-graphic">
+                <div class="absolute left-0 top-0 bottom-0 w-1.5 bg-[#0f172a] z-10"></div>
+                <div class="p-5 pl-8 flex-1 relative z-10">
+                    <div class="flex items-center gap-2 mb-1">
+                        <span class="font-sports italic font-bold text-slate-900 text-xl">09:35</span>
+                        <span class="text-[10px] font-bold text-cyan-600 bg-cyan-50 px-2 py-0.5 rounded">25m</span>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-800 leading-tight mb-1 uppercase tracking-tight">The Scout Report</h3>
+                    <p class="text-sm text-slate-600 font-medium mb-3">BP Management Update: Standards of play and expectations for 2026.</p>
+                    <div class="flex flex-wrap items-center gap-2 mt-2">
+                        <div class="flex items-center text-slate-500 text-xs font-bold bg-slate-100 px-2 py-1 rounded border border-slate-200">🎤 Youness Aissa</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Event -->
+            <div class="bg-white rounded-xl p-0 shadow-sm border border-slate-200 relative overflow-hidden flex avoid-break card-graphic">
+                <div class="absolute left-0 top-0 bottom-0 w-1.5 bg-[#0f172a] z-10"></div>
+                <div class="p-5 pl-8 flex-1 relative z-10">
+                    <div class="flex items-center gap-2 mb-1">
+                        <span class="font-sports italic font-bold text-slate-900 text-xl">10:00</span>
+                        <span class="text-[10px] font-bold text-cyan-600 bg-cyan-50 px-2 py-0.5 rounded">30m</span>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-800 leading-tight mb-1 uppercase tracking-tight">The VAR Booth</h3>
+                    <p class="text-sm text-slate-600 font-medium mb-3">Live Feedback Session: "What worked in 2025?" Open floor for wins & friction points.</p>
+                    <div class="flex flex-wrap items-center gap-2 mt-2">
+                        <div class="flex items-center text-slate-500 text-xs font-bold bg-slate-100 px-2 py-1 rounded border border-slate-200">🎤 Moderator: Michael Rattos</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- BREAK -->
+            <div class="bg-cyan-50 rounded-xl p-4 shadow-sm border border-cyan-100 relative overflow-hidden flex items-center justify-center avoid-break">
+                <span class="font-sports italic font-bold text-cyan-800 text-lg mr-4">10:30</span>
+                <span class="text-cyan-600 font-bold uppercase tracking-wider text-sm">☕ Rehydration (Tea Break)</span>
+            </div>
+
+            <!-- Event -->
+            <div class="bg-white rounded-xl p-0 shadow-sm border border-slate-200 relative overflow-hidden flex avoid-break card-graphic">
+                <div class="absolute left-0 top-0 bottom-0 w-1.5 bg-[#0f172a] z-10"></div>
+                <div class="p-5 pl-8 flex-1 relative z-10">
+                    <div class="flex items-center gap-2 mb-1">
+                        <span class="font-sports italic font-bold text-slate-900 text-xl">11:00</span>
+                        <span class="text-[10px] font-bold text-cyan-600 bg-cyan-50 px-2 py-0.5 rounded">20m</span>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-800 leading-tight mb-1 uppercase tracking-tight">The New Signings</h3>
+                    <p class="text-sm text-slate-600 font-medium mb-3">Marketing Updates: New product launches & 2026 portfolio focus.</p>
+                    <div class="flex flex-wrap items-center gap-2 mt-2">
+                        <div class="flex items-center text-slate-500 text-xs font-bold bg-slate-100 px-2 py-1 rounded border border-slate-200">🎤 Vitor Muniz</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Event -->
+            <div class="bg-white rounded-xl p-0 shadow-sm border border-slate-200 relative overflow-hidden flex avoid-break card-graphic">
+                <div class="absolute left-0 top-0 bottom-0 w-1.5 bg-[#0f172a] z-10"></div>
+                <div class="p-5 pl-8 flex-1 relative z-10">
+                    <div class="flex items-center gap-2 mb-1">
+                        <span class="font-sports italic font-bold text-slate-900 text-xl">11:20</span>
+                        <span class="text-[10px] font-bold text-cyan-600 bg-cyan-50 px-2 py-0.5 rounded">20m</span>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-800 leading-tight mb-1 uppercase tracking-tight">The Tech Edge</h3>
+                    <p class="text-sm text-slate-600 font-medium mb-3">Digital Solutions: Tech tools for market penetration and data.</p>
+                    <div class="flex flex-wrap items-center gap-2 mt-2">
+                        <div class="flex items-center text-slate-500 text-xs font-bold bg-slate-100 px-2 py-1 rounded border border-slate-200">🎤 Morris Mugo</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Event -->
+            <div class="bg-white rounded-xl p-0 shadow-sm border border-slate-200 relative overflow-hidden flex avoid-break card-graphic">
+                <div class="absolute left-0 top-0 bottom-0 w-1.5 bg-[#0f172a] z-10"></div>
+                <div class="p-5 pl-8 flex-1 relative z-10">
+                    <div class="flex items-center gap-2 mb-1">
+                        <span class="font-sports italic font-bold text-slate-900 text-xl">11:40</span>
+                        <span class="text-[10px] font-bold text-cyan-600 bg-cyan-50 px-2 py-0.5 rounded">50m</span>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-800 leading-tight mb-1 uppercase tracking-tight">The Global Assist</h3>
+                    <p class="text-sm text-slate-600 font-medium mb-3">Africa & GAP Strategy: the "America First" partnership model.</p>
+                    <div class="flex flex-wrap items-center gap-2 mt-2">
+                        <div class="flex items-center text-slate-500 text-xs font-bold bg-slate-100 px-2 py-1 rounded border border-slate-200">🎤 Fumani Smith</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- BREAK -->
+            <div class="bg-cyan-50 rounded-xl p-4 shadow-sm border border-cyan-100 relative overflow-hidden flex items-center justify-center avoid-break">
+                <span class="font-sports italic font-bold text-cyan-800 text-lg mr-4">12:30</span>
+                <span class="text-cyan-600 font-bold uppercase tracking-wider text-sm">🍽️ Lunch Break</span>
+            </div>
+
+            <!-- Event -->
+            <div class="bg-white rounded-xl p-0 shadow-sm border border-slate-200 relative overflow-hidden flex avoid-break card-graphic page-break">
+                <div class="absolute left-0 top-0 bottom-0 w-1.5 bg-[#0f172a] z-10"></div>
+                <div class="p-5 pl-8 flex-1 relative z-10">
+                    <div class="flex items-center gap-2 mb-1">
+                        <span class="font-sports italic font-bold text-slate-900 text-xl">14:00</span>
+                        <span class="text-[10px] font-bold text-cyan-600 bg-cyan-50 px-2 py-0.5 rounded">30m</span>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-800 leading-tight mb-1 uppercase tracking-tight">Fair Play & Rules</h3>
+                    <p class="text-sm text-slate-600 font-medium mb-3">Legal & Compliance: Competition Law, Parallel Imports, and Integrity.</p>
+                    <div class="flex flex-wrap items-center gap-2 mt-2">
+                        <div class="flex items-center text-slate-500 text-xs font-bold bg-slate-100 px-2 py-1 rounded border border-slate-200">🎤 Peninah Kinyua</div>
+                    </div>
+                </div>
+            </div>
+
+             <!-- Event -->
+             <div class="bg-white rounded-xl p-0 shadow-sm border border-slate-200 relative overflow-hidden flex avoid-break card-graphic">
+                <div class="absolute left-0 top-0 bottom-0 w-1.5 bg-[#0f172a] z-10"></div>
+                <div class="p-5 pl-8 flex-1 relative z-10">
+                    <div class="flex items-center gap-2 mb-1">
+                        <span class="font-sports italic font-bold text-slate-900 text-xl">14:30</span>
+                        <span class="text-[10px] font-bold text-cyan-600 bg-cyan-50 px-2 py-0.5 rounded">60m</span>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-800 leading-tight mb-1 uppercase tracking-tight">The Engine Room</h3>
+                    <p class="text-sm text-slate-600 font-medium mb-3">Cross-Functional Panel: PS, Finance, Supply Chain, & Reg. Focus on BP support.</p>
+                    <div class="flex flex-wrap items-center gap-2 mt-2">
+                        <div class="flex items-center text-slate-500 text-xs font-bold bg-slate-100 px-2 py-1 rounded border border-slate-200">🎤 Mod: M. Mbarire | Panel: Tobias M, Simon W, Racheal K, John A, Esther M.</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- BREAK -->
+            <div class="bg-cyan-50 rounded-xl p-4 shadow-sm border border-cyan-100 relative overflow-hidden flex items-center justify-center avoid-break">
+                <span class="font-sports italic font-bold text-cyan-800 text-lg mr-4">15:30</span>
+                <span class="text-cyan-600 font-bold uppercase tracking-wider text-sm">☕ Energy Break</span>
+            </div>
+
+            <!-- Event -->
+            <div class="bg-white rounded-xl p-0 shadow-sm border border-slate-200 relative overflow-hidden flex avoid-break card-graphic">
+                <div class="absolute left-0 top-0 bottom-0 w-1.5 bg-[#22d3ee] z-10"></div>
+                <div class="p-5 pl-8 flex-1 relative z-10">
+                    <div class="flex items-center gap-2 mb-1">
+                        <span class="font-sports italic font-bold text-slate-900 text-xl">16:00</span>
+                        <span class="text-[10px] font-bold text-cyan-600 bg-cyan-50 px-2 py-0.5 rounded">60m+</span>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-800 leading-tight mb-1 uppercase tracking-tight">The Unity Drill</h3>
+                    <p class="text-sm text-slate-600 font-medium mb-3">Team Building Activity: Millennial Maze</p>
+                    <div class="flex flex-wrap items-center gap-2 mt-2">
+                        <div class="flex items-center text-slate-500 text-xs font-bold bg-slate-100 px-2 py-1 rounded border border-slate-200">👥 All Alliance Members</div>
+                        <div class="flex items-center text-slate-500 text-xs font-medium bg-slate-50 px-2 py-1 rounded shadow-sm border border-slate-100"><span class="mr-1">👟</span> Sport / Casual</div>
+                    </div>
+                </div>
+            </div>
+
+             <!-- Event -->
+             <div class="bg-white rounded-xl p-0 shadow-sm border border-slate-200 relative overflow-hidden flex avoid-break card-graphic">
+                <div class="absolute left-0 top-0 bottom-0 w-1.5 bg-[#0f172a] z-10"></div>
+                <div class="p-5 pl-8 flex-1 relative z-10">
+                    <div class="flex items-center gap-2 mb-1">
+                        <span class="font-sports italic font-bold text-slate-900 text-xl">19:00</span>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-800 leading-tight mb-1 uppercase tracking-tight">Dinner</h3>
+                    <div class="mt-4 pt-3 border-t border-dashed border-slate-200 flex justify-between items-center">
+                        <div class="text-[10px] font-bold text-slate-400 uppercase tracking-wider">BUSINESS PARTNERS</div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- DAY 3: FRIDAY -->
+        <div class="px-8 py-6 pb-2 mt-6 avoid-break page-break">
+            <h2 class="text-2xl font-sports italic font-bold text-[#003087] border-b-2 border-cyan-400 pb-2 mb-4">DAY 3: 27TH FEB</h2>
+        </div>
+        <div class="px-8 space-y-4 pb-12">
+            
+            <!-- Event -->
+            <div class="bg-white rounded-xl p-0 shadow-sm border border-slate-200 relative overflow-hidden flex avoid-break card-graphic">
+                <div class="absolute left-0 top-0 bottom-0 w-1.5 bg-[#0f172a] z-10"></div>
+                <div class="p-5 pl-8 flex-1 relative z-10">
+                    <div class="flex items-center gap-2 mb-1">
+                        <span class="font-sports italic font-bold text-slate-900 text-xl">09:00</span>
+                        <span class="text-[10px] font-bold text-cyan-600 bg-cyan-50 px-2 py-0.5 rounded">10m</span>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-800 leading-tight mb-1 uppercase tracking-tight">The Morning Huddle</h3>
+                    <p class="text-sm text-slate-600 font-medium mb-3">Recap of Day 1.</p>
+                    <div class="flex flex-wrap items-center gap-2 mt-2">
+                        <div class="flex items-center text-slate-500 text-xs font-bold bg-slate-100 px-2 py-1 rounded border border-slate-200">🎤 Lilly Kamande</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Event -->
+            <div class="bg-white rounded-xl p-0 shadow-sm border border-slate-200 relative overflow-hidden flex avoid-break card-graphic">
+                <div class="absolute left-0 top-0 bottom-0 w-1.5 bg-[#005eb8] z-10"></div>
+                <div class="p-5 pl-8 flex-1 relative z-10">
+                    <div class="flex items-center gap-2 mb-1">
+                        <span class="font-sports italic font-bold text-slate-900 text-xl">09:10</span>
+                        <span class="text-[10px] font-bold text-cyan-600 bg-cyan-50 px-2 py-0.5 rounded">230m</span>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-800 leading-tight mb-1 uppercase tracking-tight">The Star Player Show</h3>
+                    <p class="text-sm text-slate-600 font-medium mb-3">BP Presentations & Best Practice - 2025 review and 2026 strategy plans.</p>
+                    <div class="flex flex-wrap items-center gap-2 mt-2">
+                        <div class="flex items-center text-slate-500 text-xs font-bold bg-slate-100 px-2 py-1 rounded border border-slate-200">🎤 Business Partners</div>
+                    </div>
+                    <div class="mt-4 pt-3 border-t border-dashed border-slate-200 flex justify-between items-center">
+                        <div class="text-[10px] font-bold text-[#005eb8] uppercase tracking-wider">BP EXCLUSIVE SHOWCASE</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- BREAK -->
+            <div class="bg-cyan-50 rounded-xl p-4 shadow-sm border border-cyan-100 relative overflow-hidden flex items-center justify-center avoid-break">
+                <span class="font-sports italic font-bold text-cyan-800 text-lg mr-4">13:00</span>
+                <span class="text-cyan-600 font-bold uppercase tracking-wider text-sm">🍽️ The Half-Time Meal (Lunch)</span>
+            </div>
+
+            <!-- Event -->
+            <div class="bg-white rounded-xl p-0 shadow-sm border border-slate-200 relative overflow-hidden flex avoid-break card-graphic">
+                <div class="absolute left-0 top-0 bottom-0 w-1.5 bg-[#0f172a] z-10"></div>
+                <div class="p-5 pl-8 flex-1 relative z-10">
+                    <div class="flex items-center gap-2 mb-1">
+                        <span class="font-sports italic font-bold text-slate-900 text-xl">14:00</span>
+                        <span class="text-[10px] font-bold text-cyan-600 bg-cyan-50 px-2 py-0.5 rounded">90m</span>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-800 leading-tight mb-1 uppercase tracking-tight">Dugout Rotations</h3>
+                    <p class="text-sm text-slate-600 font-medium mb-3">15 minute rotational sessions with respective functional teams.</p>
+                    <div class="grid grid-cols-2 gap-2 mt-2">
+                        <div class="flex items-center text-slate-500 text-xs font-bold bg-slate-100 px-2 py-1 rounded border border-slate-200">⚖️ Legal & Compliance</div>
+                        <div class="flex items-center text-slate-500 text-xs font-bold bg-slate-100 px-2 py-1 rounded border border-slate-200">📈 Com. Finance & Ops</div>
+                        <div class="flex items-center text-slate-500 text-xs font-bold bg-slate-100 px-2 py-1 rounded border border-slate-200">🩺 Professional Services</div>
+                        <div class="flex items-center text-slate-500 text-xs font-bold bg-slate-100 px-2 py-1 rounded border border-slate-200">🔬 QA / RA</div>
+                        <div class="flex items-center text-slate-500 text-xs font-bold bg-slate-100 px-2 py-1 rounded border border-slate-200">🏥 Medical & Access</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Event -->
+            <div class="bg-white rounded-xl p-0 shadow-sm border border-slate-200 relative overflow-hidden flex avoid-break card-graphic">
+                <div class="absolute left-0 top-0 bottom-0 w-1.5 bg-[#003087] z-10"></div>
+                <div class="p-5 pl-8 flex-1 relative z-10">
+                    <div class="flex items-center gap-2 mb-1">
+                        <span class="font-sports italic font-bold text-slate-900 text-xl">15:30</span>
+                        <span class="text-[10px] font-bold text-cyan-600 bg-cyan-50 px-2 py-0.5 rounded">30m</span>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-800 leading-tight mb-1 uppercase tracking-tight">The Final Whistle</h3>
+                    <p class="text-sm text-slate-600 font-medium">Closing Remarks.</p>
+                </div>
+            </div>
+
+            <!-- BREAK -->
+            <div class="bg-cyan-50 rounded-xl p-4 shadow-sm border border-cyan-100 relative overflow-hidden flex items-center justify-center avoid-break">
+                <span class="font-sports italic font-bold text-cyan-800 text-lg mr-4">16:00</span>
+                <span class="text-cyan-600 font-bold uppercase tracking-wider text-sm">☕ Cool Down (Tea Break)</span>
+            </div>
+
+             <!-- Event -->
+             <div class="bg-white rounded-xl p-0 shadow-sm border border-slate-200 relative overflow-hidden flex avoid-break card-graphic">
+                <div class="absolute left-0 top-0 bottom-0 w-1.5 bg-[#005eb8] z-10"></div>
+                <div class="p-5 pl-8 flex-1 relative z-10">
+                    <div class="flex items-center gap-2 mb-1">
+                        <span class="font-sports italic font-bold text-slate-900 text-xl">18:00</span>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-800 leading-tight mb-1 uppercase tracking-tight">Dinner & Awards</h3>
+                    <div class="flex flex-wrap items-center gap-2 mt-2">
+                        <div class="flex items-center text-slate-500 text-xs font-medium bg-slate-50 px-2 py-1 rounded shadow-sm border border-slate-100"><span class="mr-1">🤵🏿‍♂️</span> Gala / Evening Wear</div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</body>
+</html>
